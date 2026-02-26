@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taller completo de prompt efectivos IA">
+    <meta name="keywords" content="IA, Prompts, desarrollo web, Taller, programación">
+    <meta name="author" content="JJ Lizcano">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">      
+    <title>IA Aplicada a la FPI: Arte del Prompt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+  </head>
+  <body>
+    <div id="timer-bar"><div id="timer-progress"></div></div>
+    <div id="timer-display">
+      <span>TIEMPO:</span>
+      <span id="timer-text">30:00</span>
+    </div>
+
+    <div id="nav-dots"></div>
+
+    <!-- SECTION 1: PORTADA -->
+    <section class="section active" id="s1">
+      <div class="section-inner">
+        <div class="section-progress">
+          <div class="sp-item current" id="p1"></div>
+          <div class="sp-item" id="p2"></div>
+          <div class="sp-item" id="p3"></div>
+          <div class="sp-item" id="p4"></div>
+          <div class="sp-item" id="p5"></div>
+          <div class="sp-item" id="p6"></div>
+        </div>
+        <div class="section-tag">SENA · FPI · TALLER INTERACTIVO</div>
+        <h1>IA Aplicada a la FPI:<br><em>Dominando el Arte</em><br>del <span class="accent">Prompt</span></h1>
+        <p class="subtitle-hero">Un taller de 30 minutos para instructores que quieren transformar su práctica pedagógica con Inteligencia Artificial.</p>
+        <div class="hero-meta">
+          <span class="badge badge-green">⏱ 30 MINUTOS</span>
+          <span class="badge badge-yellow">🎯 INSTRUCTORES SENA</span>
+          <span class="badge badge-orange">📊 CONTABILIDAD FPI</span>
+        </div>
+        <div class="grid-3" style="margin-top:16px;">
+          <div class="card" style="text-align:center;">
+            <div style="font-size:32px;margin-bottom:8px;">🧠</div>
+            <div style="font-family:var(--mono);font-size:12px;color:var(--accent);">FUNDAMENTOS</div>
+            <p style="font-size:12px;margin-top:4px;">¿Qué es un prompt? Componentes clave y estructura</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div style="font-size:32px;margin-bottom:8px;">⚡</div>
+            <div style="font-family:var(--mono);font-size:12px;color:var(--accent);">DEMOSTRACIÓN</div>
+            <p style="font-size:12px;margin-top:4px;">Prompt inefectivo vs. optimizado en vivo</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div style="font-size:32px;margin-bottom:8px;">📒</div>
+            <div style="font-family:var(--mono);font-size:12px;color:var(--accent);">PRÁCTICA</div>
+            <p style="font-size:12px;margin-top:4px;">Caso de asientos contables completo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: QUÉ ES UN PROMPT -->
+    <section class="section" id="s2">
+      <div class="section-inner">
+        <div class="slide-num">MÓDULO 1 / FUNDAMENTOS</div>
+        <div class="section-tag">¿QUÉ ES UN PROMPT?</div>
+        <h2>La instrucción que guía a la IA</h2>
+        <div class="grid-2" style="margin-top:24px; gap:24px;">
+          <div>
+            <div class="card">
+              <p style="font-size:15px;color:var(--text);">Un <span class="hl-green">prompt</span> es cualquier texto, pregunta o instrucción que le enviamos a un modelo de IA para obtener una respuesta.</p>
+              <br>
+              <p>Es como el <span class="hl-yellow">"brief"</span> que le das a un colaborador muy capaz: cuanto más preciso, mejor el resultado.</p>
+            </div>
+            <br>
+            <div class="card" style="background: rgba(255,209,0,0.05); border-color: rgba(255,209,0,0.3);">
+              <div style="font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:10px;">💡 ANALOGÍA PEDAGÓGICA</div>
+              <p style="font-size:14px; color:var(--text);">Un prompt mal diseñado es como pedirle a un aprendiz <em style="color:var(--danger)">"haga algo con la contabilidad"</em> en lugar de darle un guía de aprendizaje clara.</p>
+            </div>
+          </div>
+          <div>
+            <div style="font-family:var(--mono);font-size:12px;color:var(--text-muted);margin-bottom:12px;">CALIDAD DEL PROMPT → CALIDAD DE RESPUESTA</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="background:rgba(255,68,68,0.1);border:1px solid rgba(255,68,68,0.3);border-radius:8px;padding:12px 16px;">
+                <div style="font-family:var(--mono);font-size:10px;color:var(--danger);margin-bottom:6px;">❌ VAGO</div>
+                <div style="font-family:var(--mono);font-size:13px;color:var(--text);">"Explique asientos contables"</div>
+              </div>
+              <div style="text-align:center;color:var(--text-muted);font-size:20px;">↓</div>
+              <div style="background:rgba(255,209,0,0.08);border:1px solid rgba(255,209,0,0.3);border-radius:8px;padding:12px 16px;">
+                <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:6px;">⚡ MEJORADO</div>
+                <div style="font-family:var(--mono);font-size:13px;color:var(--text);">"Actúa como instructor... crea ejercicio... para primer semestre..."</div>
+              </div>
+              <div style="text-align:center;color:var(--text-muted);font-size:20px;">↓</div>
+              <div style="background:rgba(0,165,80,0.08);border:1px solid rgba(0,165,80,0.3);border-radius:8px;padding:12px 16px;">
+                <div style="font-family:var(--mono);font-size:10px;color:var(--success);margin-bottom:6px;">✅ RESULTADO PEDAGÓGICO DE CALIDAD</div>
+                <div style="font-size:12px;color:var(--text-muted);">Ejercicio completo, con contexto, tabla y explicaciones.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COMPONENTES -->
+    <section class="section" id="s3">
+      <div class="section-inner">
+        <div class="slide-num">MÓDULO 1 / FUNDAMENTOS</div>
+        <div class="section-tag">COMPONENTES CLAVE</div>
+        <h2>Los 5 pilares de un prompt efectivo</h2>
+        <p style="margin-bottom:20px;">Haz clic en cada componente para revelar el ejemplo aplicado a educación.</p>
+        <div class="grid-5" style="margin-bottom:20px;">
+          <div class="component-card" onclick="revealComponent(this)">
+            <div class="icon">🎭</div>
+            <div class="label">ROL</div>
+            <div class="desc">Define quién "es" la IA para esta tarea</div>
+            <div class="example">"Actúa como instructor experto en contabilidad básica"</div>
+          </div>
+          <div class="component-card" onclick="revealComponent(this)">
+            <div class="icon">🎯</div>
+            <div class="label">TAREA</div>
+            <div class="desc">La acción específica que debe realizar</div>
+            <div class="example">"Crea un ejercicio práctico para registrar asientos contables"</div>
+          </div>
+          <div class="component-card" onclick="revealComponent(this)">
+            <div class="icon">📍</div>
+            <div class="label">CONTEXTO</div>
+            <div class="desc">Información de fondo: quiénes, dónde, qué saben</div>
+            <div class="example">"Aprendices de 1er semestre que conocen cuentas básicas"</div>
+          </div>
+          <div class="component-card" onclick="revealComponent(this)">
+            <div class="icon">📐</div>
+            <div class="label">FORMATO</div>
+            <div class="desc">Cómo debe presentarse la respuesta</div>
+            <div class="example">"Tabla con Fecha, Código, Cuenta, Debe, Haber + explicación"</div>
+          </div>
+          <div class="component-card" onclick="revealComponent(this)">
+            <div class="icon">🎨</div>
+            <div class="label">TONO</div>
+            <div class="desc">El estilo comunicativo esperado</div>
+            <div class="example">"Lenguaje claro, pedagógico, paso a paso, motivador"</div>
+          </div>
+        </div>
+        <div class="card" style="background:rgba(0,165,80,0.04);">
+          <div style="font-family:var(--mono);font-size:11px;color:var(--sena-green);margin-bottom:10px;">🏗️ LA FÓRMULA DEL PROMPT PERFECTO</div>
+          <div style="font-family:var(--mono);font-size:14px;color:var(--text);line-height:2;">
+            <span style="color:var(--accent2);">[ROL]</span> + <span style="color:var(--accent);">[TAREA]</span> + <span style="color:#64B5F6;">[CONTEXTO]</span> + <span style="color:var(--sena-green);">[FORMATO]</span> + <span style="color:#81C784;">[TONO/DATOS]</span> = <span style="color:var(--text);">✨ Respuesta de calidad</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ERRORES COMUNES -->
+    <section class="section" id="s4">
+      <div class="section-inner">
+        <div class="slide-num">MÓDULO 1 / ERRORES COMUNES</div>
+        <div class="section-tag">ERRORES QUE DEBEMOS EVITAR</div>
+        <h2>Los 4 errores más frecuentes</h2>
+        <div class="grid-2" style="margin-top:24px;">
+          <div class="error-card">
+            <div class="error-num">ERROR 01</div>
+            <h4>🌫️ Prompt Vago</h4>
+            <p>No especifica qué se quiere. La IA responde algo genérico y poco útil.</p>
+            <div style="margin-top:12px;font-family:var(--mono);font-size:12px;background:rgba(255,68,68,0.1);padding:10px;border-radius:6px;color:#FF8A80;">
+              ❌ "Explícame contabilidad"<br>
+              ✅ "Explica el principio de partida doble con un ejemplo de compra de mercancía"
+            </div>
+          </div>
+          <div class="error-card">
+            <div class="error-num">ERROR 02</div>
+            <h4>📦 Falta de Contexto</h4>
+            <p>La IA no sabe para quién es la respuesta ni el nivel del destinatario.</p>
+            <div style="margin-top:12px;font-family:var(--mono);font-size:12px;background:rgba(255,68,68,0.1);padding:10px;border-radius:6px;color:#FF8A80;">
+              ❌ "Crea un ejercicio de asientos"<br>
+              ✅ "...para aprendices de 1er semestre que ya conocen caja y bancos"
+            </div>
+          </div>
+          <div class="error-card">
+            <div class="error-num">ERROR 03</div>
+            <h4>📄 Sin Formato Definido</h4>
+            <p>La respuesta llega como texto plano sin estructura, difícil de usar en clase.</p>
+            <div style="margin-top:12px;font-family:var(--mono);font-size:12px;background:rgba(255,68,68,0.1);padding:10px;border-radius:6px;color:#FF8A80;">
+              ❌ (sin indicar formato)<br>
+              ✅ "Presenta en tabla con columnas: Fecha, Cuenta, Debe, Haber"
+            </div>
+          </div>
+          <div class="error-card">
+            <div class="error-num">ERROR 04</div>
+            <h4>🔢 Datos Ausentes</h4>
+            <p>No incluir cifras, fechas o datos específicos lleva a respuestas abstractas.</p>
+            <div style="margin-top:12px;font-family:var(--mono);font-size:12px;background:rgba(255,68,68,0.1);padding:10px;border-radius:6px;color:#FF8A80;">
+              ❌ "Una empresa compra mercancía"<br>
+              ✅ "XYZ compra $2.500.000 + IVA 19% a crédito 30 días + transporte $100.000 en efectivo"
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DEMOSTRACIÓN -->
+    <section class="section" id="s5">
+      <div class="section-inner">
+        <div class="slide-num">MÓDULO 2 / DEMOSTRACIÓN EN VIVO</div>
+        <div class="section-tag">PROMPT INEFECTIVO VS OPTIMIZADO</div>
+        <h2>Viendo la diferencia en tiempo real</h2>
+        <div class="tabs" style="margin-top:20px;">
+          <button class="tab active" onclick="switchTab(this,'tab-compare')">COMPARACIÓN</button>
+          <button class="tab" onclick="switchTab(this,'tab-analysis')">¿POR QUÉ FUNCIONA?</button>
+        </div>
+
+        <div class="tab-content active" id="tab-compare">
+          <div class="comparison-wrap">
+            <div class="prompt-bad">
+              <div class="prompt-label bad">❌ PROMPT INEFECTIVO</div>
+              <div class="prompt-text">"Explique asientos contables"</div>
+              <br>
+              <div style="font-size:12px;color:var(--text-muted);margin-bottom:10px;font-family:var(--mono);">RESPUESTA TÍPICA DE LA IA:</div>
+              <div style="background:rgba(0,0,0,0.3);padding:12px;border-radius:8px;font-size:12px;line-height:1.8;color:#aaa;">
+                "Los asientos contables son registros que se hacen en el libro diario para registrar las transacciones de una empresa. Cada asiento tiene un débito y un crédito que deben ser iguales según el principio de la partida doble..."
+                <br><br>
+                <span style="color:var(--danger);">→ Genérico, sin ejercicio, sin nivel, sin tabla, sin datos reales</span>
+              </div>
+            </div>
+            <div class="prompt-good">
+              <div class="prompt-label good">✅ PROMPT OPTIMIZADO</div>
+              <div class="prompt-visual">
+                <div class="prompt-line">
+                  <div class="tag tag-rol">ROL</div>
+                  <div class="val val-rol">Actúa como instructor experto en contabilidad básica</div>
+                </div>
+                <div class="prompt-line">
+                  <div class="tag tag-tarea">TAREA</div>
+                  <div class="val val-tarea">Crea un ejercicio práctico para registrar asientos contables</div>
+                </div>
+                <div class="prompt-line">
+                  <div class="tag tag-ctx">CONTEXTO</div>
+                  <div class="val val-ctx">Primer semestre, conocen: caja, bancos, proveedores, IVA, compras</div>
+                </div>
+                <div class="prompt-line">
+                  <div class="tag tag-fmt">FORMATO</div>
+                  <div class="val val-fmt">Enunciado + tabla (Fecha, Código, Cuenta, Debe, Haber) + explicación de cada asiento</div>
+                </div>
+                <div class="prompt-line">
+                  <div class="tag tag-datos">DATOS</div>
+                  <div class="val val-datos">XYZ: compra $2.500.000 + IVA 19% a crédito (30 días). Transporte: $100.000 en efectivo.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-analysis">
+          <div class="card">
+            <div class="analysis-item">
+              <div class="analysis-icon">🎭</div>
+              <div class="analysis-text">
+                <h4>El ROL activa el "modo instructor"</h4>
+                <p>Al decirle <span class="hl-green">"actúa como instructor experto"</span>, la IA ajusta su lenguaje, profundidad y estructura pedagógica. Sin este componente, responde como enciclopedia.</p>
+              </div>
+            </div>
+            <div class="analysis-item">
+              <div class="analysis-icon">📍</div>
+              <div class="analysis-text">
+                <h4>El CONTEXTO calibra la dificultad</h4>
+                <p>Especificar <span class="hl-yellow">"primer semestre"</span> y las cuentas que ya conocen evita que la IA use terminología avanzada o cree un ejercicio fuera de nivel.</p>
+              </div>
+            </div>
+            <div class="analysis-item">
+              <div class="analysis-icon">📐</div>
+              <div class="analysis-text">
+                <h4>El FORMATO da usabilidad inmediata</h4>
+                <p>La tabla con columnas definidas llega lista para usar en clase o copiar en el material del aprendiz. Sin formato, recibiríamos texto plano difícil de usar.</p>
+              </div>
+            </div>
+            <div class="analysis-item">
+              <div class="analysis-icon">🔢</div>
+              <div class="analysis-text">
+                <h4>Los DATOS específicos = ejercicio real</h4>
+                <p>Los valores exactos (<span class="hl-orange">$2.500.000, IVA 19%, $100.000</span>) hacen que el ejercicio sea auténtico y verificable, no una abstracción sin contexto numérico.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: RESULTADO COMPLETO -->
+    <section class="section" id="s6">
+      <div class="section-inner">
+        <div class="slide-num">MÓDULO 3 / EJEMPLO PRÁCTICO — CONTABILIDAD</div>
+        <div class="section-tag">RESPUESTA GENERADA POR LA IA</div>
+        <h2>Ejercicio: Empresa XYZ — Asientos Contables</h2>
+
+        <div class="tabs" style="margin-top:16px;">
+          <button class="tab active" onclick="switchTab(this,'tab-enunciado')">ENUNCIADO</button>
+          <button class="tab" onclick="switchTab(this,'tab-tabla')">SOLUCIÓN: TABLA</button>
+          <button class="tab" onclick="switchTab(this,'tab-didactica')">ANÁLISIS DIDÁCTICO</button>
+        </div>
+
+        <div class="tab-content active" id="tab-enunciado">
+          <div class="card">
+            <div style="font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:14px;">📄 ENUNCIADO DEL EJERCICIO</div>
+            <p style="color:var(--text);font-size:14px;line-height:1.9;">
+              La empresa <span class="hl-green">XYZ S.A.S.</span>, durante el mes de enero, realizó las siguientes operaciones:
+            </p>
+            <br>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px;">
+              <div style="background:rgba(0,165,80,0.08);border-left:3px solid var(--sena-green);padding:12px 16px;border-radius:0 8px 8px 0;">
+                <div style="font-family:var(--mono);font-size:11px;color:var(--sena-green);margin-bottom:4px;">OPERACIÓN 1 — 15 de enero</div>
+                <p style="font-size:14px;color:var(--text);">Se compra mercancía por valor de <span class="hl-yellow">$2.500.000</span> más IVA del <span class="hl-yellow">19%</span>, a crédito con plazo de <span class="hl-yellow">30 días</span> con el proveedor.</p>
+              </div>
+              <div style="background:rgba(255,107,53,0.08);border-left:3px solid var(--accent2);padding:12px 16px;border-radius:0 8px 8px 0;">
+                <div style="font-family:var(--mono);font-size:11px;color:var(--accent2);margin-bottom:4px;">OPERACIÓN 2 — 15 de enero</div>
+                <p style="font-size:14px;color:var(--text);">Se paga el <span class="hl-orange">transporte</span> de la mercancía por <span class="hl-yellow">$100.000</span> en <span class="hl-yellow">efectivo (caja)</span>.</p>
+              </div>
+            </div>
+            <br>
+            <div class="explain-box">
+              <p><strong style="color:var(--sena-green);">Actividad:</strong> Registre los asientos contables en el libro diario para cada operación, identificando las cuentas afectadas, los valores del Debe y el Haber.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-tabla">
+          <div class="card" style="overflow-x:auto;">
+            <div style="font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:14px;">📊 SOLUCIÓN — LIBRO DIARIO</div>
+            <table class="asientos-table">
+              <thead>
+                <tr>
+                  <th>FECHA</th>
+                  <th>CÓD.</th>
+                  <th>CUENTA</th>
+                  <th>DEBE ($)</th>
+                  <th>HABER ($)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Asiento 1 -->
+                <tr class="asiento-1">
+                  <td>Ene 15</td>
+                  <td>1435</td>
+                  <td>Mercancías / Inventario</td>
+                  <td class="debe">2.500.000</td>
+                  <td></td>
+                </tr>
+                <tr class="asiento-1">
+                  <td></td>
+                  <td>2408</td>
+                  <td>IVA Descontable (Comp.)</td>
+                  <td class="debe">475.000</td>
+                  <td></td>
+                </tr>
+                <tr class="asiento-1">
+                  <td></td>
+                  <td>2205</td>
+                  <td>Proveedores (Crédito 30 días)</td>
+                  <td></td>
+                  <td class="haber">2.975.000</td>
+                </tr>
+                <tr>
+                  <td colspan="5" style="font-size:11px;color:var(--text-muted);padding:6px 12px;font-style:italic;">
+                    📝 Asiento 1: Compra de mercancía a crédito. IVA = $2.500.000 × 19% = $475.000. Proveedor queda acreedor por el total.
+                  </td>
+                </tr>
+                <!-- Asiento 2 -->
+                <tr class="asiento-2">
+                  <td>Ene 15</td>
+                  <td>5160</td>
+                  <td>Gastos de Transporte</td>
+                  <td class="debe">100.000</td>
+                  <td></td>
+                </tr>
+                <tr class="asiento-2">
+                  <td></td>
+                  <td>1105</td>
+                  <td>Caja (Efectivo)</td>
+                  <td></td>
+                  <td class="haber">100.000</td>
+                </tr>
+                <tr>
+                  <td colspan="5" style="font-size:11px;color:var(--text-muted);padding:6px 12px;font-style:italic;">
+                    📝 Asiento 2: Pago de transporte en efectivo. Sale dinero de Caja (Haber) y se registra el gasto (Debe).
+                  </td>
+                </tr>
+                <!-- Totales -->
+                <tr class="total">
+                  <td colspan="3" style="text-align:right;font-size:12px;">TOTALES</td>
+                  <td>3.075.000</td>
+                  <td>3.075.000</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="explain-box" style="margin-top:12px;">
+              <p>✅ <strong style="color:var(--sena-green);">Verificación:</strong> La suma del Debe ($3.075.000) es igual a la suma del Haber ($3.075.000), confirmando el <span class="hl-yellow">principio de partida doble</span>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-didactica">
+          <div class="card">
+            <div style="font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:14px;">🎓 ELEMENTOS DIDÁCTICOS DESTACADOS</div>
+            <div class="grid-2" style="gap:16px;">
+              <div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">📚</div>
+                  <div class="analysis-text">
+                    <h4>Contexto numérico real</h4>
+                    <p>Valores concretos ($2.500.000, 19%, $100.000) permiten al aprendiz practicar cálculos reales, no abstractos.</p>
+                  </div>
+                </div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">🔢</div>
+                  <div class="analysis-text">
+                    <h4>Códigos de cuenta incluidos</h4>
+                    <p>Los códigos (1435, 2408, 2205, 5160, 1105) conectan el ejercicio con el PUC colombiano.</p>
+                  </div>
+                </div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">✅</div>
+                  <div class="analysis-text">
+                    <h4>Verificación de la partida doble</h4>
+                    <p>El ejercicio termina demostrando que Debe = Haber, reforzando el principio fundamental.</p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">📝</div>
+                  <div class="analysis-text">
+                    <h4>Explicación de cada asiento</h4>
+                    <p>Debajo de cada grupo de cuentas hay una nota explicativa, modelando cómo el instructor explicaría el asiento.</p>
+                  </div>
+                </div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">📐</div>
+                  <div class="analysis-text">
+                    <h4>Formato de tabla lista para usar</h4>
+                    <p>La tabla se puede copiar directamente al material de aprendizaje o a la guía de la FPI.</p>
+                  </div>
+                </div>
+                <div class="analysis-item">
+                  <div class="analysis-icon">🎯</div>
+                  <div class="analysis-text">
+                    <h4>Nivel adecuado al aprendiz</h4>
+                    <p>Solo usa cuentas que ya conoce el grupo (caja, bancos, proveedores, IVA, compras). Sin términos avanzados.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:16px;background:rgba(255,209,0,0.04);border-color:rgba(255,209,0,0.3);">
+            <div style="font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:10px;">🚀 RETO PARA EL INSTRUCTOR</div>
+            <p style="font-size:14px;color:var(--text);">Modifica el prompt cambiando los <span class="hl-yellow">datos específicos</span> (empresa, monto, tipo de transacción) para generar ejercicios diferentes para cada período formativo, ¡sin partir desde cero!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="nav-bottom">
+      <button class="btn btn-nav" onclick="prevSection()">← ANTERIOR</button>
+      <span id="section-counter" style="font-family:var(--mono);font-size:11px;color:var(--text-muted);padding:8px 4px;">1 / 6</span>
+      <button class="btn btn-primary" onclick="nextSection()">SIGUIENTE →</button>
+    </div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
